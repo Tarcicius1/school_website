@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        body{
+            background-color:gray;
+            font-family: Arial, sans-serif;
+            margin:0;
+            padding:0;
+            color:brown;
+            background-image: url("https://example.com/background.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+        }
+        nav{
+            background-color:lightskyblue;
+            display: flex;
+            justify-content:center;
+            align-items:center;
+            padding:20px 5px;
+
+        }
+        nav ul{
+            display:flex;
+            list-style-type:none;
+
+        }
+        nav ul li{
+            margin:0 20px;
+        }
+        nav ul li a{
+            text-decoration: none;
+            color:white;
+            font-size:20px;
+            font-weight:bold;
+        }
+        nav ul li a:hover{
+            background-color:green;
+            color:black;
+            padding: 10px 20px;
+            border-radius:20px;
+        }
+        /*HERO SECTION*/
+        .hero-image{
+            background-image: url("https://images.unsplash.com/photo-1512678080530-7760d81faba6?q=80&w=874&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+            background-size: cover;
+            background-position:center;
+            height:570px;
+            border-radius:15px;
+            margin:20px;
+
+        }
+        .hero-text{
+            color:black;
+            font-size:60px;
+            font-weight:bold;
+            text-align:center;
+            text-decoration:underline;
+            position:relative;
+            top:50%;
+            transform:translateY(-50%);
+        }
+        p{
+            color:black;
+            font-size:21px;
+            font-weight:bold;
+            margin:20px;
+            line-weight:1.6;
+        }
+        .content{
+            background-color:lightskyblue;
+            border-radius:20px;
+            padding:10px;
+            margin-left:20px;
+        }
+        footer{
+            text-align:center;
+            padding:10px;
+            background-color:lightskyblue;
+            border-radius:20px;
+        }
+        iframe{
+            width:500px;
+            border-radius:60px;
+            padding:20px;
+            align-content: center;
+        }
+        .youtube{
+            background-color:lightskyblue;
+            display: flex;
+            justify-content:center;
+            align-items:center;
+            padding:20px 5px;
+            list-style-type:none;
+        }
+    </style>
+</head>
+<body>
+<nav>
+    <ul>
+        <li><a href="">HOME</a></li>
+        <li><a href="">ABOUT</a></li>
+        <li><a href="">COURSES</a></li>
+        <li><a href="">CONTACTS</a></li>
+    </ul>
+</nav>
+<div class="hero-image">
+    <div class="hero-text">THE NAIROBI  HOSPITAL</div>
+</div>
+<section class="content">
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. A ea excepturi facere inventore ipsam minus quidem, rem tenetur voluptas. Molestiae!</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Animi deleniti dignissimos dolor ea omnis, possimus quisquam repellat soluta ullam velit.</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Autem beatae delectus earum natus nesciunt nisi sint ut? Eligendi, rerum, sunt.</p>
+</section>
+<br>
+<div class="map">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.798684048194!2d36.80134337480364!3d-1.295367398692326!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f109555d32b53%3A0x742fed8596c675f0!2sThe%20Nairobi%20Hospital!5e0!3m2!1ssw!2ske!4v1768808066508!5m2!1ssw!2ske" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+<div class="youtube">
+    <div class="you"><iframe width="560" height="315" src="https://www.youtube.com/embed/2_ikZV-zOe4?si=I7Z_KNMXg1dJKe42" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <div class="you"><iframe width="560" height="315" src="https://www.youtube.com/embed/ku0jxkHQ_ZQ?si=XxtG-JJwuOXlpLe4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <div class="you"><iframe width="560" height="315" src="https://www.youtube.com/embed/tqgB2ryRnDo?si=HDnJhwom4HNNNLoa" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> </div>
+</div>
+<footer>
+    &copy The Nairobi Hospital. All Rights Reserved.
+</footer>
+
+</body>
+</html>
